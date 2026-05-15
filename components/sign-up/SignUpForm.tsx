@@ -24,7 +24,7 @@ declare global {
 }
 const trackGAEvent = (eventName: string, eventParams: Record<string, any> | undefined) => {
   if (
-    ENVIRONMENT === "production" &&
+    // ENVIRONMENT === "production" &&
     typeof window !== "undefined" &&
     typeof window.gtag === "function"
   ) {
